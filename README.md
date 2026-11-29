@@ -3,6 +3,10 @@
 <p align="center"><em>Structural decline of frontier-AI developers in a regulatory environment<br>degraded by competitive authoritarianism and science denialism</em></p>
 
 <p align="center">
+  <img src="cover_silicon_valley.png" alt="Cover — The Threat Silicon Valley Did Not See Coming" width="380">
+</p>
+
+<p align="center">
   <a href="https://doi.org/10.5281/zenodo.20962090"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.20962090.svg" alt="DOI"></a>
   <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-A22631.svg" alt="Licence: CC BY-NC-SA 4.0"></a>
   <img src="https://img.shields.io/badge/Formats-HTML%20%C2%B7%20PDF-1c1a17.svg" alt="Formats: HTML and PDF">
@@ -14,11 +18,6 @@
   <a href="https://switchia.netlify.app/"><img src="https://img.shields.io/badge/mirror-Netlify-00C7B7?logo=netlify&logoColor=white" alt="Mirror (Netlify)"></a>
   <a href="https://switchia.pages.dev/"><img src="https://img.shields.io/badge/mirror-Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white" alt="Mirror (Cloudflare Pages)"></a>
 </p>
-
-<p align="center">
-  <img src="cover_silicon_valley.png" alt="Cover — The Threat Silicon Valley Did Not See Coming" width="380">
-</p>
-
 
 ---
 
@@ -85,4 +84,5 @@ frontier provider's most capable models as a dated, structurally diagnostic case
 ## Licence
 
 This work is licensed under a
-[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Licence (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).  
+© 2026 Miguel Moreno Muñoz.
