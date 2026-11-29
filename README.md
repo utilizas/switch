@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.20962090"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20962090-A22631?style=flat-square&labelColor=1c1a17" alt="DOI: 10.5281/zenodo.20962090"></a>
-  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-3a3a3a?style=flat-square&labelColor=1c1a17&logo=creativecommons&logoColor=white" alt="Licence: CC BY-NC-SA 4.0"></a>
-  <img src="https://img.shields.io/badge/Formats-HTML%20%C2%B7%20PDF-3a3a3a?style=flat-square&labelColor=1c1a17" alt="Formats: HTML and PDF">
+  <img src="cover_silicon_valley.png" alt="Cover — The Threat Silicon Valley Did Not See Coming" width="400">
 </p>
 
 <p align="center">
-  <img src="cover_silicon_valley.png" alt="Cover — The Threat Silicon Valley Did Not See Coming" width="400">
+  <a href="https://doi.org/10.5281/zenodo.20962090"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20962090-A22631?style=flat-square&labelColor=1c1a17" alt="DOI: 10.5281/zenodo.20962090"></a>
+  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-3a3a3a?style=flat-square&labelColor=1c1a17&logo=creativecommons&logoColor=white" alt="Licence: CC BY-NC-SA 4.0"></a>
+  <img src="https://img.shields.io/badge/Formats-HTML%20%C2%B7%20PDF-3a3a3a?style=flat-square&labelColor=1c1a17" alt="Formats: HTML and PDF">
 </p>
 
 <p align="center">
