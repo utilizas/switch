@@ -1,28 +1,28 @@
 <!-- README.md -->
+<p align="center">
+  <img src="cover_silicon_valley.png" alt="Cover — The Threat Silicon Valley Did Not See Coming" width="300">
+</p>
+
 <h1 align="center">The Threat Silicon Valley Did Not See Coming</h1>
+
 <p align="center"><em>Structural decline of frontier-AI developers in a regulatory environment<br>degraded by competitive authoritarianism and science denialism</em></p>
 
 <p align="center">
-  <img src="cover_silicon_valley.png" alt="Cover — The Threat Silicon Valley Did Not See Coming" width="380">
-</p>
-
-<p align="center">
   <strong>Miguel Moreno-Muñoz</strong><br>
-  Department of Philosophy II, University of Granada<br>
-  <a href="https://orcid.org/0000-0002-0746-9587"><img src="https://img.shields.io/badge/ORCID-0000--0002--0746--9587-A6CE39?logo=orcid&logoColor=white" alt="ORCID: 0000-0002-0746-9587"></a>
+  <sub>Department of Philosophy II · University of Granada</sub>
 </p>
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.20962090"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.20962090.svg" alt="DOI"></a>
-  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-A22631.svg" alt="Licence: CC BY-NC-SA 4.0"></a>
-  <img src="https://img.shields.io/badge/Formats-HTML%20%C2%B7%20PDF-1c1a17.svg" alt="Formats: HTML and PDF">
+  <a href="https://doi.org/10.5281/zenodo.20962090"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20962090-A22631?style=flat-square&labelColor=1c1a17" alt="DOI: 10.5281/zenodo.20962090"></a>
+  <a href="https://orcid.org/0000-0002-0746-9587"><img src="https://img.shields.io/badge/ORCID-0000--0002--0746--9587-3a3a3a?style=flat-square&labelColor=1c1a17&logo=orcid&logoColor=A6CE39" alt="ORCID: 0000-0002-0746-9587"></a>
+  <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-3a3a3a?style=flat-square&labelColor=1c1a17&logo=creativecommons&logoColor=white" alt="Licence: CC BY-NC-SA 4.0"></a>
+  <img src="https://img.shields.io/badge/Formats-HTML%20%C2%B7%20PDF-3a3a3a?style=flat-square&labelColor=1c1a17" alt="Formats: HTML and PDF">
 </p>
 
 <p align="center">
-  <a href="https://switchia.vercel.app/"><img src="https://img.shields.io/badge/canonical-switchia.vercel.app-000000?logo=vercel&logoColor=white" alt="Canonical (Vercel)"></a>
-  <a href="https://utilizas.github.io/switch/"><img src="https://img.shields.io/badge/mirror-GitHub%20Pages-121011?logo=github&logoColor=white" alt="Mirror (GitHub Pages)"></a>
-  <a href="https://switchia.netlify.app/"><img src="https://img.shields.io/badge/mirror-Netlify-00C7B7?logo=netlify&logoColor=white" alt="Mirror (Netlify)"></a>
-  <a href="https://switchia.pages.dev/"><img src="https://img.shields.io/badge/mirror-Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white" alt="Mirror (Cloudflare Pages)"></a>
+  <sub>READ ONLINE</sub><br>
+  <a href="https://switchia.vercel.app/"><strong>switchia.vercel.app</strong></a> <sub>(canonical edition)</sub><br>
+  <sub>Mirrors: <a href="https://utilizas.github.io/switch/">GitHub Pages</a> · <a href="https://switchia.netlify.app/">Netlify</a> · <a href="https://switchia.pages.dev/">Cloudflare Pages</a></sub>
 </p>
 
 ---
