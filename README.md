@@ -1,8 +1,4 @@
 <!-- README.md -->
-<p align="center">
-  <img src="cover_silicon_valley.png" alt="Cover — The Threat Silicon Valley Did Not See Coming" width="300">
-</p>
-
 <h1 align="center">The Threat Silicon Valley Did Not See Coming</h1>
 
 <p align="center"><em>Structural decline of frontier-AI developers in a regulatory environment<br>degraded by competitive authoritarianism and science denialism</em></p>
@@ -17,6 +13,10 @@
   <a href="https://orcid.org/0000-0002-0746-9587"><img src="https://img.shields.io/badge/ORCID-0000--0002--0746--9587-3a3a3a?style=flat-square&labelColor=1c1a17&logo=orcid&logoColor=A6CE39" alt="ORCID: 0000-0002-0746-9587"></a>
   <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-3a3a3a?style=flat-square&labelColor=1c1a17&logo=creativecommons&logoColor=white" alt="Licence: CC BY-NC-SA 4.0"></a>
   <img src="https://img.shields.io/badge/Formats-HTML%20%C2%B7%20PDF-3a3a3a?style=flat-square&labelColor=1c1a17" alt="Formats: HTML and PDF">
+</p>
+
+<p align="center">
+  <img src="cover_silicon_valley.png" alt="Cover — The Threat Silicon Valley Did Not See Coming" width="300">
 </p>
 
 <p align="center">
