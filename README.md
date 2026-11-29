@@ -16,13 +16,15 @@
 </p>
 
 <p align="center">
-  <img src="cover_silicon_valley.png" alt="Cover — The Threat Silicon Valley Did Not See Coming" width="300">
+  <img src="cover_silicon_valley.png" alt="Cover — The Threat Silicon Valley Did Not See Coming" width="380">
 </p>
 
 <p align="center">
   <sub>READ ONLINE</sub><br>
-  <a href="https://switchia.vercel.app/"><strong>switchia.vercel.app</strong></a> <sub>(canonical edition)</sub><br>
-  <sub>Mirrors: <a href="https://utilizas.github.io/switch/">GitHub Pages</a> · <a href="https://switchia.netlify.app/">Netlify</a> · <a href="https://switchia.pages.dev/">Cloudflare Pages</a></sub>
+  <a href="https://switchia.vercel.app/"><strong>switchia.vercel.app</strong></a> <sub>(canonical edition) · Mirrors:</sub><br> 
+  <a href="https://utilizas.github.io/switch/"><img src="https://img.shields.io/badge/mirror-GitHub%20Pages-121011?logo=github&logoColor=white" alt="Mirror (GitHub Pages)"></a>
+  <a href="https://switchia.netlify.app/"><img src="https://img.shields.io/badge/mirror-Netlify-00C7B7?logo=netlify&logoColor=white" alt="Mirror (Netlify)"></a>
+  <a href="https://switchia.pages.dev/"><img src="https://img.shields.io/badge/mirror-Cloudflare%20Pages-F38020?logo=cloudflare&logoColor=white" alt="Mirror (Cloudflare Pages)"></a>
 </p>
 
 ---
