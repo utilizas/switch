@@ -5,12 +5,12 @@
 
 <p align="center">
   <strong>Miguel Moreno-Muñoz</strong><br>
+  <a href="https://orcid.org/0000-0002-0746-9587"><img src="https://img.shields.io/badge/ORCID-0000--0002--0746--9587-3a3a3a?style=flat-square&labelColor=1c1a17&logo=orcid&logoColor=A6CE39" alt="ORCID: 0000-0002-0746-9587"></a><br>
   <sub>Department of Philosophy II · University of Granada</sub>
 </p>
 
 <p align="center">
   <a href="https://doi.org/10.5281/zenodo.20962090"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20962090-A22631?style=flat-square&labelColor=1c1a17" alt="DOI: 10.5281/zenodo.20962090"></a>
-  <a href="https://orcid.org/0000-0002-0746-9587"><img src="https://img.shields.io/badge/ORCID-0000--0002--0746--9587-3a3a3a?style=flat-square&labelColor=1c1a17&logo=orcid&logoColor=A6CE39" alt="ORCID: 0000-0002-0746-9587"></a>
   <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-3a3a3a?style=flat-square&labelColor=1c1a17&logo=creativecommons&logoColor=white" alt="Licence: CC BY-NC-SA 4.0"></a>
   <img src="https://img.shields.io/badge/Formats-HTML%20%C2%B7%20PDF-3a3a3a?style=flat-square&labelColor=1c1a17" alt="Formats: HTML and PDF">
 </p>
