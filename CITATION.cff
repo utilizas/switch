@@ -1,0 +1,46 @@
+cff-version: 1.2.0
+message: "If you use or cite this work, please cite it using the metadata below."
+title: "The Threat Silicon Valley Did Not See Coming"
+abstract: "How competitive authoritarianism and science denialism degrade the regulatory order around frontier-AI developers."
+type: software
+authors:
+  - family-names: "Moreno-Muñoz"
+    given-names: "Miguel"
+    affiliation: "University of Granada"
+    orcid: "https://orcid.org/0000-0002-0746-9587"
+version: "v1"
+date-released: 2026-06-27
+doi: 10.5281/zenodo.20962090
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.20962090
+    description: "Zenodo record (v1)"
+  - type: url
+    value: "https://switchia.vercel.app"
+    description: "Canonical HTML edition"
+repository-code: "https://github.com/utilizas/switch"
+url: "https://switchia.vercel.app"
+license: CC-BY-NC-SA-4.0
+keywords:
+  - "AI governance"
+  - "competitive authoritarianism"
+  - "science denialism"
+  - "second-order epistemic autonomy"
+  - "export controls"
+  - "frontier AI"
+  - "technology foresight"
+preferred-citation:
+  type: generic
+  title: "The Threat Silicon Valley Did Not See Coming: Structural Decline of Frontier-AI Developers in a Regulatory Environment Degraded by Competitive Authoritarianism and Science Denialism"
+  authors:
+    - family-names: "Moreno-Muñoz"
+      given-names: "Miguel"
+      affiliation: "University of Granada"
+      orcid: "https://orcid.org/0000-0002-0746-9587"
+  year: 2026
+  month: 6
+  publisher:
+    name: "Zenodo"
+  doi: 10.5281/zenodo.20962090
+  url: "https://doi.org/10.5281/zenodo.20962090"
+  license: CC-BY-NC-SA-4.0
