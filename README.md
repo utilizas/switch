@@ -7,6 +7,12 @@
 </p>
 
 <p align="center">
+  <strong>Miguel Moreno-Muñoz</strong><br>
+  Department of Philosophy II, University of Granada<br>
+  <a href="https://orcid.org/0000-0002-0746-9587"><img src="https://img.shields.io/badge/ORCID-0000--0002--0746--9587-A6CE39?logo=orcid&logoColor=white" alt="ORCID: 0000-0002-0746-9587"></a>
+</p>
+
+<p align="center">
   <a href="https://doi.org/10.5281/zenodo.20962090"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.20962090.svg" alt="DOI"></a>
   <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/"><img src="https://img.shields.io/badge/Licence-CC%20BY--NC--SA%204.0-A22631.svg" alt="Licence: CC BY-NC-SA 4.0"></a>
   <img src="https://img.shields.io/badge/Formats-HTML%20%C2%B7%20PDF-1c1a17.svg" alt="Formats: HTML and PDF">
